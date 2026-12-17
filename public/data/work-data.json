@@ -1,0 +1,34 @@
+{
+  "workData": [
+    {
+      "image": "/images/work/PocketParcel.png",
+      "title": "Pocket Parcel",
+      "client": "Pocket parcel",
+      "slug": "https://www.pocketparcel.in/"
+    },
+    {
+      "image": "/images/work/Ashurity1.jpeg",
+      "title": "Ashurity HealthCare Website",
+      "client": "Ashurity",
+      "slug": "https://www.ashurity.com/"
+    },
+    {
+      "image": "/images/work/myeduport1.jpeg",
+      "title": "MyEduPort",
+      "client": "Pacecom Technologies",
+      "slug": "https://staging.myeduport.in/"
+    },
+    {
+      "image": "/images/work/c2c.png",
+      "title": "Campus2Community",
+      "client": "Campus2Community",
+      "slug": "https://campus2community.org/"
+    },
+    {
+      "image": "/images/work/myportal1.png",
+      "title": "MyPortal",
+      "client": "Pacecom Technologies",
+      "slug": "https://myportal.pacecom.co/"
+    }
+  ]
+}

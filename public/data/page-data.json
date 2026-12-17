@@ -1,0 +1,104 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "manojsreenivas95@gmail.com",
+        "icon": "/images/icon/email_new.png"
+      },
+      {
+        "type": "phone",
+        "label": "+91 8179054207",
+        "icon": "/images/icon/call-icon.svg"
+      }
+      
+    ],
+    "socialItems": [
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin_new.svg",
+        "link": "https://www.linkedin.com/in/manojsenji"
+      },
+      {
+        "platform": "GitHub",
+        "icon": "/images/icon/github.png",
+        "link": "https://github.com/manojsenji"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "B.Tech in Electronics and Communication Engineering (ECE) - 2016",
+      "description": "Completed Bachelor of Technology in Electronics and Communication Engineering from Sreenivasa Institute of Technology and Management Studies, affiliated to JNTU Anantapur."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Java",
+        "icon": "/images/home/education-skill/java-vertical.svg",
+        "rating": 4
+      },
+      {
+        "name": "Selenium",
+        "icon": "/images/home/education-skill/selenium.svg",
+        "rating": 4
+      },
+      {
+        "name": "SQL",
+        "icon": "/images/home/education-skill/sql-com.svg",
+        "rating": 3
+      },
+      {
+        "name": "Jenkins",
+        "icon": "/images/home/education-skill/jenkins.svg",
+        "rating": 4
+      },
+        {
+          "name": "Postman",
+          "icon": "/images/home/education-skill/postman.svg",
+          "rating": 5
+        },
+      {
+        "name": "Rest Assured",
+        "icon": "/images/home/education-skill/rest-assured.svg",
+        "rating": 4
+      },
+      {
+        "name": "Git",
+        "icon": "/images/home/education-skill/git.svg",
+        "rating": 5
+      },
+      {
+        "name": "Playwright",
+        "icon": "/images/home/education-skill/playwright.svg",
+        "rating": 4
+      },
+      {
+        "name": "Cypress",
+        "icon": "/images/home/education-skill/cypress.svg",
+        "rating": 2
+      }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "LinkedIn",
+        "href": "/"
+      }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "manojsreenivas95@gmail.com",
+        "link": "mailto:manojsreenivas95@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+91 8179054207",
+        "link": "tel:+91 8179054207"
+      }
+    ]
+  }
+}
