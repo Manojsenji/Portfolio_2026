@@ -83,7 +83,7 @@ export default function Home() {
         <header className="site-header">
           <a href="#top" className="brand" aria-label="Manoj home"><span className="brand-mark">M.</span><span>MANOJ S</span></a>
           <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
-            {["About", "Experience", "Work", "Skills", "Contact"].map((item) => <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>)}
+            {["About", "Experience", "Work", "Skills", "Certifications","Contact"].map((item) => <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>)}
             <a className="nav-resume" href="/resume/Manoj%20S.pdf" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={15}/></a>
           </nav>
           <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close navigation" : "Open navigation"}>{menuOpen ? <X/> : <Menu/>}</button>
@@ -144,7 +144,7 @@ export default function Home() {
           <div className="skills-layout"><div><h2>A practical<br/><em>QA toolkit.</em></h2><p className="skills-intro">The right tool for the right layer of testing. I focus on building maintainable checks that support faster feedback and dependable releases.</p><div className="tool-orbit"><div className="orbit-ring ring-a"/><div className="orbit-ring ring-b"/><div className="orbit-core"><Code2 size={31}/><span>QUALITY</span></div><span className="orbit-chip chip-playwright">Playwright</span><span className="orbit-chip chip-java">Java</span><span className="orbit-chip chip-api">API</span><span className="orbit-chip chip-ci">CI/CD</span></div></div><div className="skill-groups">{skillGroups.map((group, i) => <div className="skill-group" key={group.title}><div className="skill-group-number">0{i+1}</div><div><h3>{group.title}</h3><div className="skill-pills">{group.items.map((item) => <span key={item}>{item}</span>)}</div></div></div>)}</div></div>
         </section>
 
-        <section className="section education-section">
+        <section className="section education-section" id="certifications">
           <div className="education-card"><div className="section-kicker"><span>05 / EDUCATION</span><span>FOUNDATION</span></div><div className="education-content"><div><span className="education-year">2016</span><h2>B.Tech — Electronics &<br/><em>Communication Engineering</em></h2><p>Sreenivasa Institute of Technology and Management Studies · JNTU Anantapur</p></div><div className="education-icon"><Zap size={34}/></div></div></div>
           <div className="certs-block"><div className="section-kicker"><span>CONTINUOUS LEARNING</span><span>CERTIFICATIONS</span></div><div className="cert-list">{certifications.map((cert, i) => <a href={cert.file} target="_blank" rel="noreferrer" className="cert-row" key={cert.name}><span className="cert-number">0{i+1}</span><span className="cert-copy"><b>{cert.name}</b><small>{cert.detail}</small></span><ArrowUpRight size={18}/></a>)}</div></div>
         </section>
