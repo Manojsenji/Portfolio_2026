@@ -122,6 +122,18 @@ const certifications = [
     file: "/images/certificates/Playwright_JS_TS_Automation_Testing_From_Scratch_&_Framework.jpg",
   },
   {
+    name: "Appium - Mobile Testing(Android/IOS) from Scratch+Frameworks",
+    detail:
+      "Learned mobile automation testing using Appium, including test script creation, UI interactions, and framework development for Android and iOS.",
+    file: "/images/certificates/Appium.jpg",
+  },
+  {
+    name: "Rest API Testing (Automation) from Scratch-Rest Assured Java",
+    detail:
+      "Learned REST API automation using Rest Assured and Java, including API requests, response validation, and test framework development.",
+    file: "/images/certificates/Rest API Testing (Automation) from Scratch-Rest Assured Java.jpg",
+  },
+  {
     name: "LambdaTest Product Certified – Automation Testing",
     detail: "Automation testing certification",
     file: "/images/certificates/LAT-66E4PC.png",
@@ -570,7 +582,7 @@ export default function Home() {
               <span>CONTINUOUS LEARNING</span>
               <span>CERTIFICATIONS</span>
             </div>
-            <div className="cert-list">
+            <div className="cert-list cert-scroll">
               {certifications.map((cert, i) => (
                 <a
                   href={cert.file}

@@ -872,6 +872,39 @@ button {
 .certs-block .section-kicker {
   margin-bottom: 12px;
 }
+/* Scrollable Certifications */
+.cert-list {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 10px;
+
+  /* Hide scrollbar by default */
+  scrollbar-width: none;
+}
+
+/* Chrome, Edge, Safari */
+.cert-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.cert-list::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 10px;
+}
+
+/* Show scrollbar on hover */
+.cert-list:hover {
+  scrollbar-width: thin;
+  scrollbar-color: #8b7cae transparent;
+}
+
+.cert-list:hover::-webkit-scrollbar-thumb {
+  background: #8b7cae;
+}
+
+.cert-list:hover::-webkit-scrollbar-thumb:hover {
+  background: #a58cff;
+}
 .cert-row {
   display: grid;
   grid-template-columns: 30px 1fr 20px;
